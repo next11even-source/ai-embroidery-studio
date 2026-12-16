@@ -1,10 +1,10 @@
 # Milestone 1: Disneyland + Eiffel Tower
 
-This test design combines the existing **Disneyland** script lettering with a simple Eiffel Tower line drawing behind it. The tower sews first in gold; the lettering sews over it in blue-green. The script uses an open-license typeface, not a trace of the official Disney wordmark.
+This test design places a small gold Eiffel Tower centered just below the blue-green **Disneyland** script. The tower is about **8 × 13 mm**, a quarter of the previous width and height. The lettering uses the [Script face from Templatemaker](https://www.templatemaker.nl/singlelinetext/), adapted from Pinyon Script.
 
 ## Does the app support uploads or text-to-design yet?
 
-No. This repository currently contains the embroidery design files only; it does not have an app flow for image upload or text-to-image generation. This is a composed SVG/PES test asset for the requested “add a tower behind the lettering” idea. Upload and generation features can be built after the first sew-out.
+Image upload and text-to-image generation are still planned. This repository contains the design files for the first sew-out.
 
 ## Files
 
@@ -14,12 +14,12 @@ No. This repository currently contains the embroidery design files only; it does
 
 ## Checked PES details
 
-- Stitched bounds: **79.7 × 65.7 mm**
-- Needle stitches: **1,095**
+- Stitched bounds: **79.7 × 37.2 mm**
+- Needle stitches: **889**
 - Thread/color blocks: **2** — Light Brown/gold tower, then Peacock Blue/blue-green lettering
-- Jumps: **18**; trims: **17**
-- Hoop: fits the M340e's **100 × 100 mm** field. Centered, side margins are about 10.2 mm and top/bottom margins about 17.2 mm.
-- Orientation: tower above the left-to-right word. Load at 100% and leave rotation at 0°.
+- Jumps and trims: **16** jumps and **15** trims
+- Hoop: fits the M340e's **100 × 100 mm** field. Centered, side margins are about 10 mm and top/bottom margins about 31 mm.
+- Orientation: the word reads left to right with the tower about 3 mm below it. Load at 100% and leave rotation at 0°.
 
 I read the PES back with PyEmbroidery and checked its bounds, needle stitches, jumps, trims, and thread count. Ink/Stitch's macOS exporter could not run in the headless build session, so this PES was written and round-tripped with PyEmbroidery from the paths and stitch settings saved in the SVG. Re-exporting through Ink/Stitch may change the exact stitch path or count. The physical sew-out is still needed.
 
@@ -28,7 +28,7 @@ I read the PES back with PyEmbroidery and checked its bounds, needle stitches, j
 Install Inkscape and Ink/Stitch using [Ink/Stitch's macOS instructions](https://inkstitch.org/docs/install-macos/). The Homebrew route is `brew install inkstitch`.
 
 1. Open `disneyland.svg` in Inkscape.
-2. Select the tower paths and confirm running stitch at 1.9 mm with no bean repeat. Select the word paths and confirm running stitch at 1.6 mm with bean repeat 1 (three passes).
+2. Select the tower paths and confirm running stitch at 1.1 mm with no bean repeat. Select the word paths and confirm running stitch at 1.6 mm with bean repeat 1 (three passes).
 3. Choose **File → Save a Copy…**.
 4. Select **Ink/Stitch: Brother Embroidery Format (.pes)** and save as `disneyland.pes`.
 
@@ -51,4 +51,4 @@ Brother lists PES as supported and the M340e's maximum design area as 100 × 100
 
 ## First sew-out
 
-Hoop scrap woven cotton with stabilizer. On the M340e preview, confirm the tower above **Disneyland** and a design around **80 × 66 mm**. Keep the size and rotation unchanged. Stitch the gold tower first, then switch to Peacock Blue for the lettering. Check legibility, tension, and puckering before using it on a finished item.
+Hoop scrap woven cotton with stabilizer. Copy the updated PES to replace any earlier copy. On the M340e preview, confirm the small tower below **Disneyland** and a design around **80 × 37 mm**. Keep the size and rotation unchanged. Stitch the gold tower first, then switch to Peacock Blue for the lettering. Check that the small tower details remain clear on fabric, and look for puckering.
